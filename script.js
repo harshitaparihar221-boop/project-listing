@@ -1,7 +1,3 @@
-// ==============================
-// CATEGORY FILTER
-// ==============================
-
 const categoryFilter = document.getElementById("category-filter");
 
 const productCards = document.querySelectorAll(".product-card");
@@ -28,11 +24,6 @@ categoryFilter.addEventListener("change", function () {
     });
 
 });
-
-
-// ==============================
-// ADD TO CART
-// ==============================
 
 const cartCount = document.getElementById("cart-count");
 
