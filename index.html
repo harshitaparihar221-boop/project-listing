@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product App - Our Products</title>
+
+    <title>ShopEase - Our Products</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +14,9 @@
 
     <!-- Navbar -->
     <header>
+
         <nav class="navbar">
+
             <h2 class="logo">ShopEase</h2>
 
             <ul class="nav-links">
@@ -26,124 +29,215 @@
             <div class="cart">
                 🛒 Cart (<span id="cart-count">0</span>)
             </div>
+
         </nav>
+
     </header>
 
 
     <!-- Main Section -->
     <main>
 
-        <!-- Page Heading -->
+        <!-- Hero Section -->
         <section class="hero">
+
             <h1>Our Products</h1>
+
             <p>Discover amazing products at the best prices.</p>
+
         </section>
 
 
-        <!-- Product Section -->
+        <!-- Products Section -->
         <section class="products-section">
 
             <div class="section-heading">
+
                 <h2>Latest Products</h2>
 
+                <!-- Category Filter -->
                 <select id="category-filter">
+
                     <option value="all">All Categories</option>
+
                     <option value="electronics">Electronics</option>
+
                     <option value="fashion">Fashion</option>
+
                     <option value="accessories">Accessories</option>
+
                 </select>
+
+
+                <!-- Price Sorting -->
+                <select id="price-sort">
+
+                    <option value="default">Sort By Price</option>
+
+                    <option value="low-high">Price: Low to High</option>
+
+                    <option value="high-low">Price: High to Low</option>
+
+                </select>
+
             </div>
 
 
-            <!-- Product Cards -->
+            <!-- Product Container -->
             <div class="product-container">
+
 
                 <!-- Product 1 -->
                 <div class="product-card" data-category="electronics">
+
                     <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
                         alt="Wireless Headphones">
 
                     <h3>Wireless Headphones</h3>
+
                     <p class="price">₹999</p>
+
                     <p class="rating">⭐ 4.5 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
 
                 <!-- Product 2 -->
                 <div class="product-card" data-category="electronics">
+
                     <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
                         alt="Smart Watch">
 
                     <h3>Smart Watch</h3>
-                    <p class="price">₹1,499</p>
+
+                    <p class="price">₹1499</p>
+
                     <p class="rating">⭐ 4.3 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
 
                 <!-- Product 3 -->
                 <div class="product-card" data-category="electronics">
+
                     <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500"
-                        alt="Keyboard">
+                        alt="Wireless Keyboard">
 
                     <h3>Wireless Keyboard</h3>
+
                     <p class="price">₹799</p>
+
                     <p class="rating">⭐ 4.2 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
 
                 <!-- Product 4 -->
                 <div class="product-card" data-category="accessories">
+
                     <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500"
                         alt="Wireless Mouse">
 
                     <h3>Wireless Mouse</h3>
+
                     <p class="price">₹499</p>
+
                     <p class="rating">⭐ 4.4 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
 
                 <!-- Product 5 -->
                 <div class="product-card" data-category="fashion">
+
                     <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
-                        alt="Shoes">
+                        alt="Casual Shoes">
 
                     <h3>Casual Shoes</h3>
-                    <p class="price">₹1,999</p>
+
+                    <p class="price">₹1999</p>
+
                     <p class="rating">⭐ 4.6 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
 
                 <!-- Product 6 -->
                 <div class="product-card" data-category="fashion">
+
                     <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
-                        alt="Backpack">
+                        alt="Travel Backpack">
 
                     <h3>Travel Backpack</h3>
+
                     <p class="price">₹899</p>
+
                     <p class="rating">⭐ 4.1 / 5</p>
+
                     <button class="add-to-cart">Add to Cart</button>
+
+                    <button class="view-details">View Details</button>
+
                 </div>
 
-            </div>
 
+            </div>
 
         </section>
 
     </main>
 
 
+    <!-- Product Details Modal -->
+    <div class="modal" id="product-modal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="close-modal">&times;</button>
+
+            <img src="" alt="Product Image" id="modal-image">
+
+            <h2 id="modal-title"></h2>
+
+            <p id="modal-price"></p>
+
+            <p id="modal-rating"></p>
+
+        </div>
+
+    </div>
+
+
     <!-- Footer -->
     <footer>
+
         <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+
     </footer>
 
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
